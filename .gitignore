@@ -1,0 +1,7 @@
+# Ignorar entorno virtual
+venv/
+__pycache__/
+*.pyc
+
+# Ignorar archivos Excel generados
+registro_folio_*.xlsx
